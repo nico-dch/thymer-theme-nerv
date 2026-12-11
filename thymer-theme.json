@@ -1,0 +1,16 @@
+{
+  "id": "nico-dch.nerv",
+  "name": "NERV",
+  "author": "nico-dch",
+  "version": "1.0.0",
+  "description": "A dark terminal-inspired theme combining deep oceanic CRT greens, muted phosphor sage text, and urgent NERV signal orange accents. Inspired by Jane Manchun Wong's NERV theme.",
+  "homepage": "https://github.com/nico-dch/thymer-theme-nerv",
+  "variants": [
+    {
+      "id": "nerv-dark",
+      "name": "NERV",
+      "appearance": "dark",
+      "css": "nerv.css"
+    }
+  ]
+}
